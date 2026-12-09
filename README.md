@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ron 👋
 
-<!--
-**ronkatz72/ronkatz72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Application Security Engineer with a strong background in Java backend development.
+I moved from building backend systems, including for a cyber-deception platform,
+into application security, where I also served as Security Champion for
+development teams.
 
-Here are some ideas to get you started:
+What I care about: making security findings useful for the people who have to fix them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current project
+
+**[fix-first](https://github.com/ronkatz72/fix-first)**: a command-line tool that merges
+SARIF results from security scanners (Semgrep, CodeQL, Checkmarx One, Trivy, Checkov,
+Gitleaks) and ranks the findings by real-world exploitation, using CISA KEV and EPSS.
+Java 21, runs in CI.
+
+Based in the Netherlands · [LinkedIn](https://www.linkedin.com/in/ron-katz-bab144401)
