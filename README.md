@@ -20,4 +20,6 @@ See it live in **[fix-first-vulnerable-demo](https://github.com/ronkatz72/fix-fi
 deliberately vulnerable code scanned on every push, with fix-first's ranked findings shown
 as GitHub code scanning alerts.
 
+[**kev-lookback**](https://github.com/ronkatz72/kev-lookback): a small Python analysis of how well EPSS flagged CVEs before CISA added them to the KEV catalog, and how much work each score threshold would have created. Work in progress.
+
 Based in the Netherlands · [LinkedIn](https://www.linkedin.com/in/ron-katz-bab144401)
